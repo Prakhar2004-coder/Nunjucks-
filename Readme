@@ -1,0 +1,37 @@
+Nunjucks Assignment — WebEngage
+
+Task Completed
+Solved all 5 Nunjucks questions using the given dataset and displayed:
+
+1. ID > 4 → Even/Odd logic
+2. Username : City : Lng (negative lng only)
+3. Name : Email : Company (.biz emails)
+4. Suite > 500 AND city in (Aliyaview / Howemouth / Gwenborough)
+5. First 15 characters of catchPhrase
+
+Files Included
+- source.html (final solution)
+- server.js (to run with Node)
+- package.json
+- Screenshots of output (optional)
+
+ How to Run
+### Option 1 — Direct
+Open `source.html` in any browser.
+
+Option 2 — Using Node Server
+1. Run: `npm install`
+2. Run: `node server.js`
+3. Open browser: `http://localhost:3000`
+
+Output Preview
+Img file is attached as Result.png 
+
+
+How to Run without server
+Simply open `source.html` in any web browser.
+
+### ▶ Run using Node server
+1. Run `npm install`
+2. Run `node server.js`
+3. Open `http://localhost:3000` in the browser
